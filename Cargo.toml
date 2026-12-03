@@ -1,0 +1,10 @@
+[package]
+name = "healthtech-ab-cutover"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "appointment_service"
+path = "src/appointment_service.rs"
+
+[dependencies]
